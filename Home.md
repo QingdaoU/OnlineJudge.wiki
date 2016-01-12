@@ -1,1 +1,1 @@
-Welcome to the OnlineJudge wiki!
+[安装说明](https://github.com/QingdaoU/OnlineJudge/wiki/%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E)
