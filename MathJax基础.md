@@ -7,6 +7,6 @@ $$x = {-b \pm \sqrt{b^2-4ac} \over 2a}.$$
 
 效果是
 
-![](https://dn-virusdefender-blog.qbox.me/2016/1760672359.png)
+![](https://dn-virusdefender-blog.qbox.me/2016/3506184316.png)
 
 因为Github上不能渲染公式，就截图代替了。
