@@ -1,4 +1,6 @@
- - 指导老师 李建波
- - `v1.0`  董延鑫 邢兆龙
- - `v2.0`  董延鑫 杨玉飞 徐可飞 王波 周鲁晓
- - `v3.0`  [李扬](https://virusdefender.net) [孙小文](https://github.com/sxwxs) [王涛](https://github.com/hohoTT)
+
+ - [virusdefender](https://virusdefender.net) 
+ - [sxwxs](https://github.com/sxwxs) 
+ - [hohoTT](https://github.com/hohoTT)
+ - [spxcds](https://github.com/spxcds)
+ - [ltwy](http://ltwy.me)
