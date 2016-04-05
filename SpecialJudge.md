@@ -75,4 +75,6 @@ int spj(FILE *input, FILE *user_output){
 
 ### 使用方法
 
-在本地测试的时候，
+在本地测试的时候，先编译，然后`./spj your_in_file_path user_output_path`。
+
+在OJ上运行的时候，判题结果来自于`main`函数的返回值。要注意的时候OJ上判题程序也是在沙箱中运行的，时间限制为题目时间限制的3倍，内存限制为1G。
