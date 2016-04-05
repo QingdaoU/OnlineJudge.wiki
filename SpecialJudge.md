@@ -44,6 +44,7 @@ int main(int argc, char *args[]){
     }
 
     result = spj(input, user_output);
+    printf("result: %d\n", result);
     
     close_file(input);
     close_file(user_output);
@@ -71,3 +72,7 @@ int spj(FILE *input, FILE *user_output){
      */
 }
 ```
+
+### 使用方法
+
+在本地测试的时候，
