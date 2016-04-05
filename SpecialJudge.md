@@ -1,6 +1,6 @@
 SpecialJudge判题程序示例
 
-```
+```c
 #include <stdio.h>
 
 
