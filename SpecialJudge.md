@@ -56,6 +56,5 @@ int spj(FILE *input, FILE *user_output){
       }
       return 0;
      */
-    return NULL;
 }
 ```
