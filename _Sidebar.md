@@ -7,5 +7,6 @@
  - 使用帮助
    - [MathJax基础](https://github.com/QingdaoU/OnlineJudge/wiki/MathJax%E5%9F%BA%E7%A1%80)
    - [Special Judge](https://github.com/QingdaoU/OnlineJudge/wiki/SpecialJudge)
+   - [CPU时间和实际运行时间](https://github.com/QingdaoU/OnlineJudge/wiki/%E5%AE%9E%E9%99%85%E8%BF%90%E8%A1%8C%E6%97%B6%E9%97%B4%E5%92%8CCPU%E6%97%B6%E9%97%B4)
  - [QQ群](https://github.com/QingdaoU/OnlineJudge/wiki/QQ%E7%BE%A4)
  - [感谢](https://github.com/QingdaoU/OnlineJudge/wiki/%E6%84%9F%E8%B0%A2)
