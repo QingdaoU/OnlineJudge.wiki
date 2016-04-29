@@ -1,0 +1,13 @@
+为了确保数据安全，请记得即使备份，同时建议开启MySQL的binlog，这是服务器鹏溃后唯一的数据恢复方法。
+
+默认的MySQL的docker镜像是没有开启binlog的选项的，如果要开启请按照下面的步骤操作：
+
+ - 新建一个Dockerfile
+ - 写入下面的内容
+
+```
+FROM mysql:latest
+RUN printf "\nserver-id=1\nlog-bin=binlog\n" >> /etc/mysql/my.cnf
+```
+
+ - 运行`docker build -t mysql .`
