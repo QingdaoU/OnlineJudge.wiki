@@ -11,4 +11,4 @@ RUN printf "\nserver-id=1\nlog-bin=binlog\n" >> /etc/mysql/my.cnf
 ```
 
  - 运行`docker build -t mysql .`
- - 在`dockerfiles/oj_web_server/下面运行docker-compose up -d`
+ - 在`dockerfiles/oj_web_server/`下面运行`docker-compose up -d`
