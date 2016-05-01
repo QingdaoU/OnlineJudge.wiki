@@ -62,7 +62,7 @@ touch /etc/rsyncd/rsyncd.motd          #非必须，连接上rsyncd显示的欢�
 chmod 600 /etc/rsyncd/rsyncd.secrets
 ```
 
-####编辑主配置文件 rsyncd.conf 
+编辑主配置文件 rsyncd.conf 
 
 ```
 #全局配置
