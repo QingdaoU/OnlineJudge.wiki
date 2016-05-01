@@ -12,17 +12,7 @@ rsync [OPTION]... [USER@]HOST:SRC DEST
 rsync [OPTION]... [USER@]HOST::SRC DEST
 rsync [OPTION]... SRC [USER@]HOST::DEST rsync [OPTION]... rsync://[USER@]HOST[:PORT]/SRC [DEST]
 ```
-　　
-对应于以上六种命令格式，rsync有六种不同的工作模式：
-
-
-1. 拷贝本地文件。当SRC和DES路径信息都不包含有单个冒号":"分隔符时就启动这种工作模式。                                                                             rsync  -avz  /root/a/  /root/backup
-2. 使用一个远程shell程序(如rsh、ssh)来实现将本地机器的内容拷贝到远程机器。当DST路径地址包含单个冒号":"分隔符时启动该模式。　           rsync  -avz  /root/a/  root@192.168.10.10:/root/backup
-3. 使用一个远程shell程序(如rsh、ssh)来实现将远程机器的内容拷贝到本地机器。当SRC地址路径包含单个冒号":"分隔符时启动该模式。              rsync  -avz  root@192.168.10.10:/root/test/ /root/backup
-4. 从远程rsync服务器中拷贝文件到本地机。当SRC路径信息包含"::"分隔符时启动该模式。                                                                                      rsync  -avz  root@192.168.10.10::mymodule /root/backup
-5. 从本地机器拷贝文件到远程rsync服务器中。当DST路径信息包含"::"分隔符时启动该模式。                                                                                   rsync  -avz  /root/backup/   root@192.168.10.10::mymodule 
-6. 列远程机的文件列表。这类似于rsync传输，不过只要在命令中省略掉本地机信息即可。                                                                                       rsync  -avz  rsync://192.168.10.10::mymodule
- 
+　　使用参数
  
 ```
 -t    --times  保持文件时间信息,将源文件的modify time同步到目标文件
