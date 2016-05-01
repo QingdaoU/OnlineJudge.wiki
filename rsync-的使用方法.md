@@ -50,7 +50,7 @@ rsync [OPTION]... SRC [USER@]HOST::DEST rsync [OPTION]... rsync://[USER@]HOST[:P
 -stats                给出某些文件的传输状态
  ```
 
-　　sync服务器端的配置
+####sync服务器端的配置
 在/etc/rsyncd目录下创建如下文件
 ```
 touch /etc/rsyncd/rsyncd.conf          #主配置文件
@@ -62,7 +62,7 @@ touch /etc/rsyncd/rsyncd.motd          #非必须，连接上rsyncd显示的欢�
 chmod 600 /etc/rsyncd/rsyncd.secrets
 ```
 
-编辑主配置文件 rsyncd.conf 
+####编辑主配置文件 rsyncd.conf 
 
 ```
 #全局配置
@@ -139,4 +139,3 @@ crontab -e
 0 */1 * * * rsync -avz --delete --progress --password-file=/home/root/rsync.pwd root@192.168.10.10::mymodule  ~/backup
 ```
 就可以实现每隔1小时自动备份
-
