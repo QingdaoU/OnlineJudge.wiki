@@ -9,6 +9,7 @@ rsync是一个快速的,功能相当强大的文件传输工具.它可以通过L
 ```
 touch /etc/rsyncd/rsyncd.conf          #主配置文件
 touch /etc/rsyncd/rsyncd.passwd        #用户名密码文件，一组用户一行，用户名和密码使用 : 分割
+```
 必须注意的是，rsyncd服务的密码文件权限必须是600
 ```
 chmod 600 /etc/rsyncd/rsyncd.secrets
