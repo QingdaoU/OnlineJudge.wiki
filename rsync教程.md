@@ -25,52 +25,34 @@ chmod 600 /etc/rsyncd/rsyncd.secrets
 
 #    pid file 守护进程pid文件
 #    port 守护进程监听端口
-#    address 守护进程监听ip
+#    chroot，提升安全性，客户端连接模块，首先chroot到模块path参数指定的目录下
+#    chroot为yes时必须使用root权限，且不能备份path路径外的链接文件
+#    read only 只读, 如果是yes的话,则只能从服务器同步到客户端, 不能从客户端同步到服务器端
+#    host allow为允许fsyncd服务的ip, host deny为不允许访问rsyncd服务的ip，*是全部(不涵盖在hosts allow中声明的ip，注意和hosts allow的先后顺序)
+#    max connections为最大的连接数
+#    log file 指定rsync发送消息日志文件，而不是发送给syslog，如果不填这个参数默认发送给syslog
+
 pid file = /usr/local/var/run/rsyncd.pid
 port = 873
-address = 192.168.1.2
-#rsyncd 守护进程运行系统用户全局配置，也可在具体的块中独立配置,
 uid = root
 gid = root
-#允许 chroot，提升安全性，客户端连接模块，首先chroot到模块path参数指定的目录下
-#chroot为yes时必须使用root权限，且不能备份path路径外的链接文件
 use chroot = yes
-#只读, 如果是yes的话,则不能从客户端同步到服务器端
 read only = no
-#允许访问rsyncd服务的ip，ip端或者单独ip之间使用空格隔开
 hosts allow = 192.168.10.10/255.255.255.0 192.162.11.1 182.11.11.1/255.255.255.0
-#不允许访问rsyncd服务的ip，*是全部(不涵盖在hosts allow中声明的ip，注意和hosts allow的先后顺序)
 hosts deny = *
-#客户端最大连接数
-max connections = 5
-#欢迎文件路径，可选的
-motd file = /etc/rsyncd/rsyncd.motd
-
-#日志相关
-#    log file 指定rsync发送消息日志文件，而不是发送给syslog，如果不填这个参数默认发送给syslog
-#    transfer logging 是否记录传输文件日志
-#    timeout连接超时时间
 log file = /usr/local/logs/rsyncd.log
-transfer logging = yes
-timeout = 300
 
-
-#    模块配置(可配置多个)
-#模块 模块名称必须使用[]环绕，比如要访问data1,则地址应该是root@192.168.10.10::mymodule
+#模块配置(可配置多个)
 [mymodule]
-#模块根目录，必须指定
+#    path 模块根目录，必须指定
+#    list 是否允许列出模块里的内容
+#    auth users 模块验证用户名称，可使用空格或者逗号隔开多个用户名
+#    sercrets file模块验证密码文件 可放在全局配置里
+#    exclude 排除目录，多个之间使用空格隔开
 path = /home/username
-#是否允许列出模块里的内容
 list = yes
-#忽略错误
-#ignore errors
-#模块验证用户名称，可使用空格或者逗号隔开多个用户名
 auth users = mymoduleuser1
-#模块验证密码文件 可放在全局配置里
 secrets file = /etc/rsyncd/rsyncd.passwd
-#注释
-comment = some description about this moudle
-#排除目录，多个之间使用空格隔开
 exclude = test1/ test2/
 ```
  配置密码文件 rsyncd.passwd
