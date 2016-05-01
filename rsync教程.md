@@ -3,48 +3,12 @@
 
 rsync是一个快速的,功能相当强大的文件传输工具.它可以通过LAN/WAN快速同步多台主机之间的文件.它每次同步只同步两个文件不同的部分,因此传输速度很快.并且备份文档能保留源文档的权限、属主、属组、时间等属性.
 
-rsync一共有6中命令格式
-
-```
-rsync [OPTION]... SRC DEST
-rsync [OPTION]... SRC [USER@]host:DEST
-rsync [OPTION]... [USER@]HOST:SRC DEST
-rsync [OPTION]... [USER@]HOST::SRC DEST
-rsync [OPTION]... SRC [USER@]HOST::DEST rsync [OPTION]... rsync://[USER@]HOST[:PORT]/SRC [DEST]
-```
-　　使用参数
- 
-```
--t    --times  保持文件时间信息,将源文件的modify time同步到目标文件
--I    --ignore-times 不跳过那些有同样的时间和长度的文件。
--v    --verbose 详细模式输出。
--z    --compress 对备份的文件先压缩再传输
--r    --recursive 对子目录以递归模式处理。
--l    --links 保留软链结。
--p    --perms 保持文件权限
--g    --group 保持文件属组信息。
--o    --owner 保持文件属主信息。
--P    --partial 断点续传,保留那些因故没有完全传输的文件，以是加快随后的再次传输
--D    --devices 保持设备文件信息。
--a    --archive 归档模式，表示以递归方式传输文件，并保持所有文件属性，等于-rlptgoD
---delete              删除那些DST中SRC没有的文件
---exclude=PATTERN     指定排除不需要传输的文件模式
---include=PATTERN     指定不排除而需要传输的文件模式
---exclude-from=FILE   排除FILE中指定模式的文件
---include-from=FILE   不排除FILE指定模式匹配的文件
---config=FILE         指定其他的配置文件，不使用默认的rsyncd.conf文件
---port=PORT           指定其他的rsync服务端口
---progress            在传输时显示传输过程
---log-format=FORMAT   指定日志文件格式
---password-file=FILE  从FILE中得到密码
--stats                给出某些文件的传输状态
- ```
 
 ####sync服务器端的配置
 在/etc/rsyncd目录下创建如下文件
 ```
 touch /etc/rsyncd/rsyncd.conf          #主配置文件
-touch /etc/rsyncd/rsyncd.passwd       #用户名密码文件，一组用户一行，用户名和密码使用 : 分割
+touch /etc/rsyncd/rsyncd.passwd        #用户名密码文件，一组用户一行，用户名和密码使用 : 分割
 touch /etc/rsyncd/rsyncd.motd          #非必须，连接上rsyncd显示的欢迎信息，此文件可不创建
 ```
 必须注意的是，rsyncd服务的密码文件权限必须是600
