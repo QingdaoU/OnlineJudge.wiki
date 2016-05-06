@@ -54,12 +54,12 @@ mymoduleuser1:abc123456
 ```
 启动rsync服务
 ```
-rsync --daemon --config=/etc/rsyncd.conf
+rsync --daemon --config=/etc/rsyncd/rsyncd.conf
 ```
 
 ####rsync 客户端自动与服务器同步数据
 
-在/etc/rsyncd.passwd文件中写入密码
+在/etc/rsyncd/rsyncd.passwd文件中写入密码
 ```
 abc123456
 ```
@@ -70,6 +70,6 @@ crontab -e
 ```
 然后写入
 ```
-0 */1 * * * rsync -avz --delete --password-file=/etc/rsyncd.passwd ojrsync@qduoj.com::testcase /home/test_case/
+0 */1 * * * rsync -avz --delete --password-file=/etc/rsyncd/rsyncd.passwd ojrsync@qduoj.com::testcase /home/test_case/
 ```
 就可以实现每隔1小时自动备份
