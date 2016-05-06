@@ -12,7 +12,7 @@ touch /etc/rsyncd/rsyncd.passwd        #用户名密码文件，一组用户一�
 ```
 必须注意的是，rsyncd服务的密码文件权限必须是600
 ```
-chmod 600 /etc/rsyncd/rsyncd.secrets
+chmod 600 /etc/rsyncd/rsyncd.passwd
 ```
 
 编辑主配置文件 rsyncd.conf 
