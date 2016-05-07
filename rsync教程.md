@@ -35,7 +35,7 @@ uid = root
 gid = root
 use chroot = yes
 read only = yes
-log file = /var/log/rsyncd.log
+log file = /code/log/rsyncd.log
 
 #模块配置(可配置多个)
 [mymodule]
@@ -43,7 +43,7 @@ log file = /var/log/rsyncd.log
 #    list 是否允许列出模块里的内容
 #    auth users 模块验证用户名称，可使用空格或者逗号隔开多个用户名
 #    sercrets file模块验证密码文件 可放在全局配置里
-path = /home/username
+path = /OnlineJudge/test_case/
 list = yes
 auth users = mymoduleuser1
 secrets file = /etc/rsyncd/rsyncd.passwd
