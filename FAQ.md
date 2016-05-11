@@ -1,4 +1,18 @@
 ## 查看Docker容器运行状态
+运行`docker ps -a`，可以看到以下输出。
+
+```
+root@qduoj:~# docker ps -a
+CONTAINER ID        IMAGE                 COMMAND                  CREATED             STATUS                   PORTS                                              NAMES
+fe895daf5dc0        qduoj/judger          "/bin/sh -c 'bash /va"   8 days ago          Up 8 days                0.0.0.0:8085->8080/tcp                             judger_judger_1
+59adc72e78df        qduoj/oj_web_server   "/bin/sh -c 'bash /co"   2 weeks ago         Up 9 days                127.0.0.1:8080->8080/tcp                           ojwebserver_oj_web_server_1
+a3c97be2031d        chat                  "/bin/sh -c 'bash /co"   4 weeks ago         Up 9 days                0.0.0.0:8888->8888/tcp, 127.0.0.1:8088->8080/tcp   docker_chat_server_1
+4905e0cbea19        redis                 "/entrypoint.sh redis"   4 weeks ago         Up 9 days                6379/tcp                                           docker_redis_1
+7943f041cd74        php:5-fpm             "php-fpm"                7 weeks ago         Exited (0) 10 days ago                                                      src_xss_server_1
+
+```
+
+`CONTAINER_ID`就是容器的id，以后会经常用到。`STATUS`就是当前容器的运行状态，`Up xxx`就是正常运行状态，`Exited (x) xxx`就是退出状态。
 
 ## 进入正在运行的容器
 
