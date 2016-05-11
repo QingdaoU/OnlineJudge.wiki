@@ -20,6 +20,4 @@ a3c97be2031d        chat                  "/bin/sh -c 'bash /co"   4 weeks ago  
 
 ## 容器异常退出
 
-容器`STATUS`显示为`Exited(x) xxx`，运行`docker logs {CONTAINER_ID}`
-
-## 数据库不存在
+容器`STATUS`显示为`Exited(x) xxx`，运行`docker logs {CONTAINER_ID}`，查看错误信息。
