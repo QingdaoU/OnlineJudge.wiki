@@ -21,3 +21,9 @@ a3c97be2031d        chat                  "/bin/sh -c 'bash /co"   4 weeks ago  
 ## 容器异常退出
 
 容器`STATUS`显示为`Exited(x) xxx`，运行`docker logs {CONTAINER_ID}`，查看错误信息。
+
+## No such file or directory
+
+查看docker-compose.yml中文件映射的路径是否有误，冒号前面应该是服务器上实际的路径，冒号后面的不需要修改。
+
+
