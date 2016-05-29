@@ -26,4 +26,6 @@ a3c97be2031d        chat                  "/bin/sh -c 'bash /co"   4 weeks ago  
 
 查看docker-compose.yml中文件映射的路径是否有误，冒号前面应该是服务器上实际的路径，冒号后面的不需要修改。
 
+## 显示所有人的提交
 
+查看oj/setting.py最后一行
