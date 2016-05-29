@@ -28,4 +28,4 @@ a3c97be2031d        chat                  "/bin/sh -c 'bash /co"   4 weeks ago  
 
 ## 显示所有人的提交
 
-查看oj/setting.py最后一行
+查看oj/settings.py最后一行
