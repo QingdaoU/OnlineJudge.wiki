@@ -6,6 +6,7 @@
    - [代码升级说明](https://github.com/QingdaoU/OnlineJudge/wiki/%E4%BB%A3%E7%A0%81%E5%8D%87%E7%BA%A7%E8%AF%B4%E6%98%8E)
    - [FAQ](https://github.com/QingdaoU/OnlineJudge/wiki/FAQ)
  - 使用帮助
+   - [跨主机同步测试用例](https://github.com/QingdaoU/OnlineJudge/wiki/%E8%B7%A8%E4%B8%BB%E6%9C%BA%E5%90%8C%E6%AD%A5%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B)
    - [MathJax基础](https://github.com/QingdaoU/OnlineJudge/wiki/MathJax%E5%9F%BA%E7%A1%80)
    - [Special Judge](https://github.com/QingdaoU/OnlineJudge/wiki/SpecialJudge)
    - [CPU时间和实际运行时间](https://github.com/QingdaoU/OnlineJudge/wiki/%E5%AE%9E%E9%99%85%E8%BF%90%E8%A1%8C%E6%97%B6%E9%97%B4%E5%92%8CCPU%E6%97%B6%E9%97%B4)
