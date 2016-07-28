@@ -29,3 +29,7 @@ a3c97be2031d        chat                  "/bin/sh -c 'bash /co"   4 weeks ago  
 ## 显示所有人的提交
 
 在`oj/custom_settings.py`中增加`SHOW_ALL_SUBMISSIONS_LIST = True`
+
+## 提交一直是waiting的状态
+
+重启judger的docker容器
