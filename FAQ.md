@@ -32,4 +32,8 @@ a3c97be2031d        chat                  "/bin/sh -c 'bash /co"   4 weeks ago  
 
 ## 提交一直是waiting的状态
 
-重启judger的docker容器
+在`dockerfiles/judger`目录运行`docker-compose restart`
+
+## 在启动容器的时候 ERROR: client and server don't have same version (client : 1.21, server: 1.18)
+
+运行`export COMPOSE_API_VERSION=1.18` 或者尝试升级docker-compose
