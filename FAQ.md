@@ -16,7 +16,7 @@ a3c97be2031d        chat                  "/bin/sh -c 'bash /co"   4 weeks ago  
 
 ## 进入正在运行的容器
 
-由`docker ps -a`得到CONTAINER_ID，然后运行`docker run -it {CONTAINER_ID} /bin/bash`。
+由`docker ps -a`得到CONTAINER_ID，然后运行`docker exec -it {CONTAINER_ID} /bin/bash`。
 
 ## 容器异常退出
 
@@ -37,3 +37,8 @@ a3c97be2031d        chat                  "/bin/sh -c 'bash /co"   4 weeks ago  
 ## 在启动容器的时候 ERROR: client and server don't have same version (client : 1.21, server: 1.18)
 
 运行`export COMPOSE_API_VERSION=1.18` 或者尝试升级docker-compose
+
+## CentOS 常见问题
+
+ - docker之间无法连通，尝试关闭防火墙或添加规则。
+ - 访问网页无法限制静态文件，尝试关闭SELlinux或者添加规则。
