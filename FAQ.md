@@ -38,6 +38,14 @@ a3c97be2031d        chat                  "/bin/sh -c 'bash /co"   4 weeks ago  
 
 运行`export COMPOSE_API_VERSION=1.18` 或者尝试升级docker-compose
 
+## Welcome to nginx
+
+nginx配置中server_name和当前访问的域名是否一致
+
+## 静态文件无法显示
+ 
+确认是否访问的是80端口
+
 ## CentOS 常见问题
 
  - docker之间无法连通，尝试关闭防火墙或添加规则。
