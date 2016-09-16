@@ -40,7 +40,7 @@ a3c97be2031d        chat                  "/bin/sh -c 'bash /co"   4 weeks ago  
 
 ## Welcome to nginx
 
-nginx配置中server_name和当前访问的域名是否一致
+ - nginx配置中server_name和当前访问的域名是否一致
 
 ## 静态文件无法显示
  
