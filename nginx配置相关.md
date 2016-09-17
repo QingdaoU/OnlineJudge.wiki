@@ -6,6 +6,5 @@
 
 怎么修改配置文件？
 
- - `alias /upload`修改为实际的`upload`文件夹的位置，默认是`/home/upload`
- - `alias /static`修改为`static/release`文件夹的位置，默认是`/home/OnlineJudge/static/release`
+ - `alias xxx`修改为实际的文件夹的位置
  - `proxy_pass http://oj_web_server:8080`修改为`proxy_pass http://127.0.0.1:8080`
