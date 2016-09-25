@@ -52,3 +52,7 @@ a3c97be2031d        chat                  "/bin/sh -c 'bash /co"   4 weeks ago  
 
  - docker之间无法连通，尝试关闭防火墙或添加规则。
  - 访问网页无法限制静态文件，尝试关闭SELlinux或者添加规则。
+
+## Invalid token
+
+ - 请查看admin界面上判题服务器的密码和judger的docker-compose.yml中的rpc_token是否完全一致
