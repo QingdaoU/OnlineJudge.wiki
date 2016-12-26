@@ -12,6 +12,7 @@
    - [Special Judge](https://github.com/QingdaoU/OnlineJudge/wiki/SpecialJudge)
    - [CPU时间和实际运行时间](https://github.com/QingdaoU/OnlineJudge/wiki/%E5%AE%9E%E9%99%85%E8%BF%90%E8%A1%8C%E6%97%B6%E9%97%B4%E5%92%8CCPU%E6%97%B6%E9%97%B4)
    - [测试用例上传](https://github.com/QingdaoU/OnlineJudge/wiki/%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B%E4%B8%8A%E4%BC%A0)
+   - [SMTP配置](https://github.com/QingdaoU/OnlineJudge/wiki/SMTP)
    - [MySQL binlog](https://github.com/QingdaoU/OnlineJudge/wiki/MySQL-binlog)
  - [QQ群](https://github.com/QingdaoU/OnlineJudge/wiki/QQ%E7%BE%A4)
  - [感谢](https://github.com/QingdaoU/OnlineJudge/wiki/%E6%84%9F%E8%B0%A2)
